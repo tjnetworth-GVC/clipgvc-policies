@@ -1,3 +1,5 @@
+cat > _headers << 'EOF'
 /tiktokMMiovzNZdCgsTBxS7rQRTZBj0dPPKx0P.txt
   Content-Type: text/plain
   Cache-Control: public, max-age=0, must-revalidate
+EOF
