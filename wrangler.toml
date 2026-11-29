@@ -1,0 +1,3 @@
+name = "clipgvc-policies"
+compatibility_date = "2025-11-29"
+pages_build_output_dir = "."
