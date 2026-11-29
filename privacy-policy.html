@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ClipGVC</title>
+  <meta name="description" content="ClipGVC Privacy Policy — How we collect, use, and protect your data including TikTok API data.">
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --fg: #e8e8ed;
+      --muted: #888899;
+      --accent: #00d4aa;
+      --accent-dim: #00d4aa33;
+      --card: #12121a;
+      --border: #2a2a3a;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #fafafa;
+        --fg: #1a1a2e;
+        --muted: #666677;
+        --accent: #00a388;
+        --accent-dim: #00a38822;
+        --card: #ffffff;
+        --border: #e0e0e8;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+    header { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    section { margin-bottom: 3rem; }
+    h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; color: var(--fg); }
+    h3 { font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 0.75rem; color: var(--fg); }
+    p { margin-bottom: 1rem; color: var(--fg); }
+    ul { margin: 0.5rem 0 1rem 1.5rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { font-family: var(--font-mono); font-size: 0.9em; background: var(--accent-dim); padding: 0.15em 0.4em; border-radius: 4px; }
+    pre { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; overflow-x: auto; margin: 1rem 0; }
+    pre code { background: none; padding: 0; }
+    .highlight-box { background: var(--accent-dim); border: 1px solid var(--accent); border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; }
+    .highlight-box strong { color: var(--accent); }
+    .toc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+    .toc h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+    .toc ul { list-style: none; margin: 0; padding: 0; }
+    .toc li { margin: 0.4rem 0; }
+    .toc a { color: var(--fg); font-size: 0.95rem; }
+    .toc a:hover { color: var(--accent); }
+    footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; text-align: center; }
+    .effective-date { font-weight: 600; color: var(--fg); }
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.3rem; }
+      .container { padding: 2rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective: <span class="effective-date">November 28, 2026</span> | <a href="/">clipgvc.com</a></p>
+    </header>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#data-we-collect">2. Data We Collect</a></li>
+        <li><a href="#tiktok-data">3. TikTok API Data (Login Kit & Share Kit)</a></li>
+        <li><a href="#how-we-use-data">4. How We Use Your Data</a></li>
+        <li><a href="#data-sharing">5. Data Sharing & Disclosure</a></li>
+        <li><a href="#data-retention">6. Data Retention & Deletion</a></li>
+        <li><a href="#security">7. Security</a></li>
+        <li><a href="#your-rights">8. Your Rights</a></li>
+        <li><a href="#children">9. Children's Privacy</a></li>
+        <li><a href="#changes">10. Changes to This Policy</a></li>
+        <li><a href="#contact">11. Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section id="overview">
+      <h2>1. Overview</h2>
+      <p>ClipGVC ("we," "our," "us") operates <a href="https://clipgvc.com">clipgvc.com</a> and related services (the "Service"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service.</p>
+      <p>By using the Service, you agree to the collection and use of information in accordance with this policy.</p>
+    </section>
+
+    <section id="data-we-collect">
+      <h2>2. Data We Collect</h2>
+      <h3>2.1 Account & Profile Data</h3>
+      <ul>
+        <li>Email address (for account creation and notifications)</li>
+        <li>Name or username you provide</li>
+        <li>Password hash (bcrypt, never stored in plaintext)</li>
+      </ul>
+      <h3>2.2 Usage Data</h3>
+      <ul>
+        <li>Clips you create, schedule, or post</li>
+        <li>Caption text and hashtags you write</li>
+        <li>Scheduling preferences (platform, time, privacy level)</li>
+        <li>Post results (success/failure, platform video IDs)</li>
+      </ul>
+      <h3>2.3 Technical Data</h3>
+      <ul>
+        <li>IP address, browser type, operating system</li>
+        <li>Access times, pages viewed</li>
+        <li>Error logs (sanitized — no sensitive data)</li>
+      </ul>
+    </section>
+
+    <section id="tiktok-data">
+      <h2>3. TikTok API Data (Login Kit & Share Kit)</h2>
+      <p>We integrate with TikTok via their official <strong>Login Kit</strong> and <strong>Share Kit (Content Posting API)</strong>. This section details exactly what TikTok data we access and why.</p>
+
+      <div class="highlight-box">
+        <strong>Key Principle:</strong> We only access data you explicitly authorize via TikTok's OAuth consent screen. You can revoke access anytime from TikTok Settings → Authorized Apps or from your ClipGVC dashboard.
+      </div>
+
+      <h3>3.1 Login Kit — Scopes Requested</h3>
+      <table style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:0.95rem;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border); text-align:left;">
+            <th style="padding:0.5rem;">Scope</th>
+            <th style="padding:0.5rem;">Data Fields</th>
+            <th style="padding:0.5rem;">Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;"><code>user.info.basic</code></td>
+            <td style="padding:0.5rem;"><code>open_id</code>, <code>union_id</code>, <code>avatar_url</code>, <code>display_name</code>, <code>username</code></td>
+            <td style="padding:0.5rem;">Identify you uniquely; display name/avatar in your dashboard</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;"><code>user.info.profile</code></td>
+            <td style="padding:0.5rem;"><code>bio</code>, <code>follower_count</code>, <code>following_count</code>, <code>likes_count</code>, <code>video_count</code></td>
+            <td style="padding:0.5rem;">Show account health metrics in your private dashboard</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;"><code>user.info.stats</code></td>
+            <td style="padding:0.5rem;">Aggregate account statistics</td>
+            <td style="padding:0.5rem;">Cross-platform analytics comparison</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>3.2 Share Kit (Content Posting API) — Scope Requested</h3>
+      <table style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:0.95rem;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border); text-align:left;">
+            <th style="padding:0.5rem;">Scope</th>
+            <th style="padding:0.5rem;">Data Written</th>
+            <th style="padding:0.5rem;">Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;"><code>video.upload</code></td>
+            <td style="padding:0.5rem;">Video file (MP4, ≤500MB, ≤180s), caption, hashtags, <code>privacy_level</code> (Public/Friends/Private)</td>
+            <td style="padding:0.5rem;">Post your scheduled clips to your TikTok profile</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;"><code>video.list</code> (optional)</td>
+            <td style="padding:0.5rem;">Your recent TikTok posts (read-only)</td>
+            <td style="padding:0.5rem;">Show "Your Recent Posts" in dashboard</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>3.3 What We Do NOT Access</h3>
+      <ul>
+        <li>❌ Direct messages, chats, or contacts</li>
+        <li>❌ Liked videos, watch history, or search history</li>
+        <li>❌ Drafts or unpublished content</li>
+        <li>❌ Payment or financial information</li>
+        <li>❌ Device identifiers beyond what TikTok provides in OAuth</li>
+      </ul>
+
+      <h3>3.4 TikTok Token Handling</h3>
+      <ul>
+        <li><strong>Access tokens</strong> (short-lived, ~24h): Stored encrypted (AES-256) at rest, never logged, auto-refreshed via refresh token</li>
+        <li><strong>Refresh tokens</strong> (1-year expiry): Stored encrypted, used only to obtain new access tokens</li>
+        <li><strong>Revocation</strong>: Clicking "Disconnect TikTok" in your dashboard immediately calls TikTok's <code>/v2/oauth/revoke/</code> endpoint, deletes all tokens, and cancels scheduled TikTok posts</li>
+      </ul>
+    </section>
+
+    <section id="how-we-use-data">
+      <h2>4. How We Use Your Data</h2>
+      <ul>
+        <li><strong>Provide the Service</strong>: Create clips, schedule posts, publish to TikTok/Reels/Shorts/X</li>
+        <li><strong>Dashboard & Analytics</strong>: Show connected accounts, post history, cross-platform metrics</li>
+        <li><strong>Authentication</strong>: Verify your identity, manage sessions</li>
+        <li><strong>Communication</strong>: Send scheduling confirmations, error alerts, security notices (opt-out available)</li>
+        <li><strong>Improve & Secure</strong>: Analyze usage patterns (aggregated), detect abuse, enforce Terms</li>
+        <li><strong>Legal Compliance</strong>: Respond to lawful requests, enforce our rights</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your data. We do <strong>not</strong> use your content for AI training or advertising.</p>
+    </section>
+
+    <section id="data-sharing">
+      <h2>5. Data Sharing & Disclosure</h2>
+      <h3>5.1 Service Providers</h3>
+      <p>We may share data with trusted third parties who perform services on our behalf (hosting, databases, email delivery). They are contractually bound to protect your data and use it only for our purposes.</p>
+      <h3>5.2 TikTok API</h3>
+      <p>Data you authorize (Section 3) is sent to TikTok's API endpoints solely to perform actions you initiate (fetch profile, post video). We do not share your data with TikTok beyond what's required for the API calls you trigger.</p>
+      <h3>5.3 Legal Requirements</h3>
+      <p>We may disclose data if required by law, court order, or to protect our rights, safety, or users.</p>
+      <h3>5.4 No Sale</h3>
+      <p>We do not sell, rent, or trade your personal information to third parties.</p>
+    </section>
+
+    <section id="data-retention">
+      <h2>6. Data Retention & Deletion</h2>
+      <table style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:0.95rem;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border); text-align:left;">
+            <th style="padding:0.5rem;">Data Type</th>
+            <th style="padding:0.5rem;">Retention</th>
+            <th style="padding:0.5rem;">Deletion Trigger</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">Account profile (email, name)</td>
+            <td style="padding:0.5rem;">Active account lifetime</td>
+            <td style="padding:0.5rem;">Account deletion request</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">TikTok access/refresh tokens</td>
+            <td style="padding:0.5rem;">Until revoked or expired</td>
+            <td style="padding:0.5rem;">"Disconnect TikTok" or 1 year inactivity</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">Cached TikTok profile data</td>
+            <td style="padding:0.5rem;">24 hours (refreshed on login)</td>
+            <td style="padding:0.5rem;">Auto-expire; manual disconnect</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">Scheduled/posted clips metadata</td>
+            <td style="padding:0.5rem;">90 days after post</td>
+            <td style="padding:0.5rem;">Account deletion or manual request</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">Video files (uploaded to our pipeline)</td>
+            <td style="padding:0.5rem;">7 days after processing</td>
+            <td style="padding:0.5rem;">Auto-cleanup; manual request</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:0.5rem;">Access/error logs (sanitized)</td>
+            <td style="padding:0.5rem;">30 days</td>
+            <td style="padding:0.5rem;">Auto-rotation</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Right to Deletion</strong>: You may request full account deletion anytime from your dashboard or by emailing <a href="mailto:privacy@clipgvc.com">privacy@clipgvc.com</a>. We will delete all associated data within 30 days (typically <24 hours).</p>
+    </section>
+
+    <section id="security">
+      <h2>7. Security</h2>
+      <ul>
+        <li><strong>Encryption in transit</strong>: TLS 1.2+ for all API and dashboard traffic</li>
+        <li><strong>Encryption at rest</strong>: AES-256 for tokens, passwords (bcrypt), sensitive metadata</li>
+        <li><strong>Least privilege</strong>: Tokens scoped to minimum required permissions</li>
+        <li><strong>Sanitized logging</strong>: Error logs contain only status codes and error codes — never raw API responses, tokens, or PII</li>
+        <li><strong>File permissions</strong>: State files restricted to owner read/write (0600)</li>
+        <li><strong>Rate limiting</strong>: API and posting endpoints protected against abuse</li>
+      </ul>
+      <p>No system is 100% secure. If you discover a vulnerability, please email <a href="mailto:security@clipgvc.com">security@clipgvc.com</a>.</p>
+    </section>
+
+    <section id="your-rights">
+      <h2>8. Your Rights</h2>
+      <p>Depending on your jurisdiction (GDPR, CCPA, etc.), you may have the right to:</p>
+      <ul>
+        <li><strong>Access</strong>: Request a copy of your data</li>
+        <li><strong>Rectify</strong>: Correct inaccurate data</li>
+        <li><strong>Erase</strong>: Delete your data ("Right to be Forgotten")</li>
+        <li><strong>Restrict</strong>: Limit processing</li>
+        <li><strong>Portability</strong>: Receive your data in a structured format</li>
+        <li><strong>Object</strong>: Opt out of certain processing</li>
+      </ul>
+      <p>Exercise these rights via your dashboard or email <a href="mailto:privacy@clipgvc.com">privacy@clipgvc.com</a>. We respond within 30 days.</p>
+    </section>
+
+    <section id="children">
+      <h2>9. Children's Privacy</h2>
+      <p>The Service is not directed to children under 13 (or 16 in some jurisdictions). We do not knowingly collect data from children. If you believe a child has provided us data, contact us immediately for deletion.</p>
+    </section>
+
+    <section id="changes">
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this policy. Material changes will be posted on this page with a revised "Effective Date" and notified via email (if you have an account). Continued use after changes constitutes acceptance.</p>
+    </section>
+
+    <section id="contact">
+      <h2>11. Contact Us</h2>
+      <p>Questions, concerns, or rights requests:</p>
+      <ul style="list-style:none; padding:0;">
+        <li><strong>General/Privacy</strong>: <a href="mailto:privacy@clipgvc.com">privacy@clipgvc.com</a></li>
+        <li><strong>Security</strong>: <a href="mailto:security@clipgvc.com">security@clipgvc.com</a></li>
+        <li><strong>Support</strong>: <a href="mailto:support@clipgvc.com">support@clipgvc.com</a></li>
+        <li><strong>Postal</strong>: ClipGVC, [Your Business Address if required]</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2026 ClipGVC. All rights reserved.</p>
+      <p><a href="/terms">Terms of Service</a> • <a href="/privacy">Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
